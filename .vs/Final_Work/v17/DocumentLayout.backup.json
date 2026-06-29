@@ -1,0 +1,520 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\ispp41\\Final_Work\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\cartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\cartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\orderpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\orderpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\orderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\orderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\models\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\models\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\models\\orderpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\models\\orderpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\controllers\\bookscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\controllers\\bookscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\bookstoreclient.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\bookstoreclient.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\bookstoreclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\bookstoreclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|c:\\temp\\ispp41\\final_work\\bookstoreclient\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A8B35F5-A632-4ADD-B51D-9C8F36FAF7F7}|BookStoreClient\\BookStoreClient.csproj|solutionrelative:bookstoreclient\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\final_work.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\final_work.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|c:\\temp\\ispp41\\final_work\\final_work\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{44AF3967-AB18-4F74-B4D3-6B495DC6115D}|Final_Work\\Final_Work.csproj|solutionrelative:final_work\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Final_Work\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:33:11.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartWindow.xaml",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\CartWindow.xaml",
+              "RelativeDocumentMoniker": "BookStoreClient\\CartWindow.xaml",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\CartWindow.xaml*",
+              "RelativeToolTip": "BookStoreClient\\CartWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-20T05:44:52.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\CartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\CartWindow.xaml.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\CartWindow.xaml.cs",
+              "RelativeToolTip": "BookStoreClient\\CartWindow.xaml.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAD4v3YAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T05:50:02.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\OrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\OrderWindow.xaml.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\OrderWindow.xaml.cs",
+              "RelativeToolTip": "BookStoreClient\\OrderWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T08:20:43.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderPost.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\OrderPost.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\OrderPost.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\OrderPost.cs",
+              "RelativeToolTip": "Final_Work\\Models\\OrderPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T06:12:31.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\Books.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\Books.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\Books.cs",
+              "RelativeToolTip": "Final_Work\\Models\\Books.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:37:01.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\Order.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\Order.cs",
+              "RelativeToolTip": "Final_Work\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T06:32:27.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Final_Work\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:42:03.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Final_Work\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:30:27.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderProduct.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\OrderProduct.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\OrderProduct.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\OrderProduct.cs",
+              "RelativeToolTip": "Final_Work\\Models\\OrderProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T06:36:26.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Models\\Users.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Models\\Users.cs",
+              "RelativeToolTip": "Final_Work\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:38:17.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Final_Work\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwB0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T06:26:49.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderManager.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\Models\\OrderManager.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\Models\\OrderManager.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\Models\\OrderManager.cs",
+              "RelativeToolTip": "BookStoreClient\\Models\\OrderManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T11:11:08.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "BookStoreClient\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T08:53:53.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BookStoreClient\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAUwBUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T08:05:49.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Program.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Program.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Program.cs",
+              "RelativeToolTip": "Final_Work\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:31:34.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderPost.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\Models\\OrderPost.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\Models\\OrderPost.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\Models\\OrderPost.cs",
+              "RelativeToolTip": "BookStoreClient\\Models\\OrderPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T06:14:42.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BookStoreClient\\MainWindow.xaml",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\MainWindow.xaml",
+              "RelativeToolTip": "BookStoreClient\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T08:05:50.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Final_Work\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:32:19.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BooksControllers.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\BooksControllers.cs",
+              "RelativeDocumentMoniker": "Final_Work\\Controllers\\BooksControllers.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Controllers\\BooksControllers.cs",
+              "RelativeToolTip": "Final_Work\\Controllers\\BooksControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T08:02:43.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\AssemblyInfo.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\AssemblyInfo.cs",
+              "RelativeToolTip": "BookStoreClient\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T05:36:15.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\Models\\Books.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\Models\\Books.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\Models\\Books.cs",
+              "RelativeToolTip": "BookStoreClient\\Models\\Books.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T08:06:27.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderWindow.xaml",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\OrderWindow.xaml",
+              "RelativeDocumentMoniker": "BookStoreClient\\OrderWindow.xaml",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\OrderWindow.xaml",
+              "RelativeToolTip": "BookStoreClient\\OrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T08:20:40.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookStoreClient",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\BookStoreClient.csproj",
+              "RelativeDocumentMoniker": "BookStoreClient\\BookStoreClient.csproj",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\BookStoreClient.csproj",
+              "RelativeToolTip": "BookStoreClient\\BookStoreClient.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-19T11:00:16.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BookStoreClient\\App.xaml.cs",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\App.xaml.cs",
+              "RelativeToolTip": "BookStoreClient\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:59:28.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookStoreClient.csproj",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\BookStoreClient.csproj",
+              "RelativeDocumentMoniker": "BookStoreClient\\BookStoreClient.csproj",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\BookStoreClient.csproj",
+              "RelativeToolTip": "BookStoreClient\\BookStoreClient.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-19T11:01:57.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "BookStoreClient\\LoginWindow.xaml",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\LoginWindow.xaml",
+              "RelativeToolTip": "BookStoreClient\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T08:52:27.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\App.xaml",
+              "RelativeDocumentMoniker": "BookStoreClient\\App.xaml",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\BookStoreClient\\App.xaml",
+              "RelativeToolTip": "BookStoreClient\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T08:54:54.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Final_Work.http",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Final_Work.http",
+              "RelativeDocumentMoniker": "Final_Work\\Final_Work.http",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\Final_Work.http",
+              "RelativeToolTip": "Final_Work\\Final_Work.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-18T07:45:48.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\appsettings.json",
+              "RelativeDocumentMoniker": "Final_Work\\appsettings.json",
+              "ToolTip": "C:\\temp\\ispp41\\Final_Work\\Final_Work\\appsettings.json",
+              "RelativeToolTip": "Final_Work\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-18T07:35:09.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Final_Work\\Final_Work.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BookStoreClient\\BookStoreClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
